@@ -1,15 +1,15 @@
 {
   "template": {
-    "version": "template-v1.0.12",
+    "version": "template-v1.0.16",
     "sha": "5e3f1a97f4aef024c17c6f52733b7f61108ff3c3"
   },
-  "studio": "v0.1.31",
+  "studio": "v0.1.34",
   "bundle_id": {
-    "android": "win.cleverpanel.bolinwu",
-    "ios": "win.cleverpanel.bolinwu",
-    "macos": "win.cleverpanel.bolinwu",
-    "macos_ex": "win.cleverpanel.bolinwu.ex",
-    "windows": "win.cleverpanel.bolinwu"
+    "android": "com.wubolin.clevervpn.test",
+    "ios": "com.wubolin.clevervpn.test",
+    "macos": "com.wubolin.clevervpn.test",
+    "macos_ex": "com.wubolin.clevervpn.test.ex",
+    "windows": "com.wubolin.clevervpn.test"
   },
   "crm": {
     "base": "https://bolinwu.clever-panel.win",
