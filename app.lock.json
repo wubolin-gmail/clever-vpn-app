@@ -3,7 +3,7 @@
     "version": "template-v1.0.12",
     "sha": "dca1a9e7ea8e0d0a1a2e7751f67ec84ad6ce2c06"
   },
-  "studio": "v0.1.30",
+  "studio": "v0.1.31",
   "bundle_id": {
     "android": "com.wubolin.clevervpn.test",
     "ios": "com.wubolin.clevervpn.test",
