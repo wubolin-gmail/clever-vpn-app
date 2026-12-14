@@ -1,0 +1,18 @@
+{
+  "template": {
+    "version": "template-v1.0.16",
+    "sha": "67864dc6ec8fd734255cbefeab29575185e99108"
+  },
+  "studio": "v0.1.44",
+  "bundle_id": {
+    "android": "win.cleverpanel.bolinwuorg",
+    "ios": "win.cleverpanel.bolinwuorg",
+    "macos": "win.cleverpanel.bolinwuorg",
+    "macos_ex": "win.cleverpanel.bolinwuorg.ex",
+    "windows": "win.cleverpanel.bolinwuorg"
+  },
+  "crm": {
+    "base": "https://bolinwu-org.clever-panel.win",
+    "id": "d01894fc-47af-413e-938f-23712e7a1f5d"
+  }
+}

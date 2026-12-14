@@ -1,0 +1,25 @@
+{
+  "name": "Next VPN",
+  "short_name": "NextVPN",
+  "tagline": "Fast, private, online.",
+  "color": "#3b82f6",
+  "theme": {
+    "preset": "system",
+    "colors": {
+      "accent": "#0ea5e9",
+      "background": "",
+      "surface": "",
+      "text": ""
+    }
+  },
+  "links": {
+    "terms": "https://www.clever-vpn.org/terms",
+    "privacy": "https://www.clever-vpn.org/privacy",
+    "support": "https://www.clever-vpn.org/contact",
+    "website": "https://www.clever-vpn.org"
+  },
+  "window": {
+    "width": 420,
+    "height": 800
+  }
+}
